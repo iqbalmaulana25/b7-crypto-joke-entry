@@ -9,7 +9,7 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 // life, one breath, and the turn lands on "diversified" meaning twelve
 // different ways to lose money at once.
 const line =
-  "I bought the dip. The dip dipped again, so now my portfolio is diversified: I lose money in twelve different coins at once.";
+  "I bought the dip. The dip kept dipping, so now my portfolio is diversified: I lose money in twelve different coins at once.";
 
 // Gate guard: the scorer only accepts a single line of 1..200 characters
 // (counted with the trailing newline this program writes).
